@@ -51,5 +51,3 @@ git commit -m "exercicio de modularizacao"
 git remote add origin https://github.com/Arthur6734/mlops-pipeline.git
 git push -u origin main
 ```
-
-
